@@ -55,9 +55,11 @@ You can test it by using `systemctl hibernate`. If your PC turns off, and when y
 ## Step 2: Edit Boot Entry
 Run the included helper script to calculate your UUID and physical offset automatically:
 
-`chmod +x scripts/get_resume_params.sh`
+```
+chmod +x scripts/get_resume_params.sh
 
-`./scripts/get_resume_params.sh`
+./scripts/get_resume_params.sh
+```
 
 Output Example: resume=UUID=a1b2c3d4-... resume_offset=34816
 
@@ -134,7 +136,7 @@ echo "Setting next boot target..."
 sudo efibootmgr --bootnext $WIN_ID
 
 # 4. HIBERNATE
-echo "Hibernating Linux..."
+echo "Hibernating..."
 systemctl hibernate
 ```
 
