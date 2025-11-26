@@ -1,4 +1,4 @@
-# Arch & Windows Hibernation Loop
+# Linux & Windows Hibernation Loop
 
 This repository contains the configuration needed to maintain active sessions on both Arch Linux and Windows simultaneously. You can hibernate one OS, boot into the other, and switch back and forth without ever closing your apps.
 
