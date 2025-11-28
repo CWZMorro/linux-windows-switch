@@ -177,3 +177,6 @@ Result: Linux saves state and powers off. Press Power Button to boot Windows.
 2. Click Hibernate. (WARNING: DO NOT click Shutdown or Restart)
    
 Result: Windows saves state and powers off. Press Power Button to boot Linux.
+
+### Note: If your time is not sync in windows/linux remember to do so or the time will be inaccurate.
+
