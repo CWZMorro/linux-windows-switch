@@ -4,6 +4,8 @@ This repository contains the configuration needed to maintain active sessions on
 
 This repository documents the configuration and scripts required to establish a seamless dual-boot hibernation loop between Linux and Windows on UEFI systems.
 
+Here's a tool version if you don't want to go through the entire process yourself: https://github.com/CWZMorro/swap-OS
+
 ## Requirements
 
 Firmware: UEFI System (Legacy BIOS is not supported).
