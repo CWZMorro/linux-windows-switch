@@ -12,7 +12,7 @@ Firmware: UEFI System (Legacy BIOS is not supported).
 
 Storage: Enough disk space on Linux for a Swapfile equal to your RAM size.
 
-Permissions(obviosly): Root/Sudo access on Linux, Administrator access on Windows.
+Permissions(obviously): Root/Sudo access on Linux, Administrator access on Windows.
 
 Bootloader: Systemd-boot or GRUB.
 
