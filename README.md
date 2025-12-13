@@ -18,9 +18,9 @@ Bootloader: Systemd-boot or GRUB.
 
 ## Limitations
 
-- Currently supports 2 Operating Systems only
+- Only supports 2 Operating Systems
 
-  (Support for multi-boot is planned in the future update)
+  Edit: Read https://github.com/CWZMorro/swap-OS/wiki if you want support for multiple OS
 - Only Arch has been officially tested. Other distros are untested but they should work. (Feel free to try on your own and let me know if there is any problem)
 
 Filesystem Safety (ATTENTION!!): You must never mount your Windows partitions (C: or D:) as Read-Write inside Linux while Windows is hibernated (unless you know you are doing).
